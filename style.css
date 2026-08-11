@@ -27,7 +27,9 @@ body {
     margin-bottom: 10px;
     transition: 0.3s ease;
     cursor: default;
-    color: rgba(23, 216, 23, 0.636);
+    color: #334155;
+    font-size: 30px;
+    font-weight: 700;
 }
 
 .main h2:hover {
@@ -84,7 +86,7 @@ body {
 
 .img-gallery {
     width: 80%;
-    margin:100px auto 50px;
+    margin:25px auto 50px;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     grid-gap: 30px;
