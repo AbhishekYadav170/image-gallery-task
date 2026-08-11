@@ -22,7 +22,7 @@
 
     <div class="full-img" id="fullImgBox">
       <img src="images/img1.jpg" id="fullImg" />
-      <span onclick="closeFullImg()">X</span>
+      <span onclick="closeFullImg()">x</span>
     </div>
     <!-- <div class="img-gallery">
 
@@ -38,18 +38,18 @@
 
     <div class="img-gallery">
       <!-- Technology -->
-      <img src="images/tech1.jpg" data-category="technology" />
-      <img src="images/tech2.jpg" data-category="technology" />
+      <img src="images/tech1.jpg" data-category="technology" onclick="openFullImg(this.src)" />
+      <img src="images/tech2.jpg" data-category="technology" onclick="openFullImg(this.src)" />
 
       <!-- Nature -->
-      <img src="images/nature1.jpg" data-category="nature" />
-      <img src="images/nature2.jpg" data-category="nature" />
-      <img src="images/nature3.jpg" data-category="nature" />
+      <img src="images/nature1.jpg" data-category="nature" onclick="openFullImg(this.src)"/>
+      <img src="images/nature2.jpg" data-category="nature" onclick="openFullImg(this.src)"/>
+      <img src="images/nature3.jpg" data-category="nature" onclick="openFullImg(this.src)"/>
 
       <!-- Model -->
-      <img src="images/model1.jpg" data-category="model" />
-      <img src="images/model2.jpg" data-category="model" />
-      <img src="images/model3.jpg" data-category="model" />
+      <img src="images/model1.jpg" data-category="model" onclick="openFullImg(this.src)"/>
+      <img src="images/model2.jpg" data-category="model" onclick="openFullImg(this.src)"/>
+      <img src="images/model3.jpg" data-category="model" onclick="openFullImg(this.src)"/>
 
     </div>
     <script src="script.js"></script>
